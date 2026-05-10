@@ -4,7 +4,6 @@ import time
 import adafruit_sht31d
 import board
 from gpiozero import PWMOutputDevice
-from micropython import const
 from prometheus_client import Gauge, start_http_server
 
 # Setup Sensor
