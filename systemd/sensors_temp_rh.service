@@ -1,0 +1,11 @@
+[Unit]
+After=network.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 /usr/local/bin/exporter.py
+DynamicUser=yes
+SupplementaryGroups=i2c
+
+[Install]
+WantedBy=default.target
